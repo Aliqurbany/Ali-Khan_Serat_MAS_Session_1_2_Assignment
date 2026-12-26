@@ -1,22 +1,32 @@
-# Virtual environments
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environment
+my_env/
 my_venv/
 .venv/
 venv/
-env/
 
 # Python cache
 __pycache__/
 *.py[cod]
-.pytest_cache/
 
-# Secrets
-.env
-.env.*
+# Generated output folders
+OUPUTS/
+OUTPUTS/
+OUTPUT/
 
-# IDE
+# Exclude the unrelated old project
+llm_multi_agent_session1/
+
+# IDE files
 .vscode/
 .idea/
 
-# Generated files
-OUTPUT/
-*.log
+# Test cache
+.pytest_cache/
+# Exclude unrelated old project
+llm_multi_agent_sesion1/
+llm_multi_agent_session1/
