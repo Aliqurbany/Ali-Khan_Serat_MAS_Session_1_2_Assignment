@@ -1,0 +1,65 @@
+[11/26/26 01:45:10] INFO     Processing request of type           server.py:733
+                             ListToolsRequest                                  
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+                    INFO     Processing request of type           server.py:733
+                             CallToolRequest                                   
+Traceback (most recent call last):
+MCP SERVER TEST
+==================================================
+
+AVAILABLE TOOLS:
+- calculate_discount: Calculate the final price after applying a discount.
+- count_words: Count the number of words in a text.
+- run_python: Execute Python code in an isolated OnlineCompiler sandbox.
+
+    Use this tool for nontrivial Python computations.
+    Do not use it for discount calculations or word counting.
+    
+
+==================================================
+TEST 1: CALCULATE DISCOUNT
+170.0
+
+==================================================
+TEST 2: COUNT WORDS
+6
+
+==================================================
+TEST 3: REMOTE PYTHON EXECUTION
+Execution status: success
+Exit code: 0
+Execution time: 0.0294 seconds
+Memory usage: 14688 KB
+
+Output:
+Numbers: [10, 20, 30, 40, 50]
+Average: 30.0
+
+Errors:
+
+
+==================================================
+MCP TESTING COMPLETED
+  File "D:\LLM_Multi_Agents\Session 2\mcp_main.py", line 167, in <module>
+    asyncio.run(main())
+  File "C:\Users\Niazi Wall\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Niazi Wall\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Niazi Wall\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\LLM_Multi_Agents\Session 2\mcp_main.py", line 158, in main
+    output_file.write_text(
+  File "C:\Users\Niazi Wall\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Niazi Wall\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'D:\\LLM_Multi_Agents\\OUTPUT\\mcp_main_output.txt'
